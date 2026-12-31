@@ -8,19 +8,7 @@
 
 <br/><br/>
 
-<img src="./profile/about-life.svg?v=4" alt="What I build" width="100%"/>
-
-<br/><br/>
-
 <img src="./profile/signal.svg?v=4" alt="Current signal" width="100%"/>
-
-<br/><br/>
-
-<img src="./profile/tech-stack-v2.svg?v=4" alt="Tech stack" width="100%"/>
-
-<br/><br/>
-
-<img src="./profile/ai-architecture.svg?v=4" alt="AI system architecture" width="100%"/>
 
 <br/><br/>
 
@@ -38,39 +26,228 @@
 
 </div>
 
-## 🚀 Featured builds
+---
 
-### 🧠 AI & Intelligent Systems
+## 👨‍💻 About Me
 
-| **Project** | **What it is** | **Stack** | **Demo / Repo** | **⭐ Stars** |
-|:---|:---|:---|:---:|---:|
-| [**Smart-AI-Study-Assistant**](https://github.com/adityasing9/Smart-AI-Study-Assistant) | Cloud-native study companion with RAG, multimodal vision, and voice interaction | `React` `FastAPI` `RAG` `LLMs` | [🔗 Live Demo](https://smart-ai-study-assistant.vercel.app/) | **16** |
-| [**TSE**](https://github.com/adityasing9/TSE) | AI-powered Terminal Assistant for engineering students with intelligent reasoning | `TypeScript` `React` `AI` `CLI` | [🔗 Live Demo](https://portal-olive-ten.vercel.app/) | **10** |
-| [**StudyAI**](https://github.com/adityasing9/StudyAI) | Mini NotebookLM for students built with modular RAG architecture | `Python` `RAG` `NLP` `FastAPI` | [💻 GitHub](https://github.com/adityasing9/StudyAI) | **6** |
-| [**WinOptimize-AI**](https://github.com/adityasing9/WinOptimize-AI) | Intelligent Windows background process analyzer & 1-click optimizer | `Python` `AI` `Windows API` | [💻 GitHub](https://github.com/adityasing9/WinOptimize-AI) | **1** |
+I'm **Aaditya Singh**, an AI & Machine Learning engineering student passionate about building intelligent software, autonomous agents, developer tools, and real-world applications.
 
-### ⚡ Full-Stack & Web Platforms
+I enjoy exploring how artificial intelligence, system programming, and modern web technologies can work together.
 
-| **Project** | **What it is** | **Stack** | **Demo / Repo** | **⭐ Stars** |
-|:---|:---|:---|:---:|---:|
-| [**Hack-Pass**](https://github.com/adityasing9/Hack-Pass) | Production-ready event ticketing, dynamic QR tracking & Google Wallet integration | `Next.js` `TypeScript` `Supabase` | [🔗 Live Demo](https://e-hackpass.vercel.app) | **8** |
-| [**QR-SaaS-Dynamic**](https://github.com/adityasing9/QR-SaaS-Dynamic) | Dynamic QR code SaaS platform with analytics, smart redirects, and A/B testing | `FastAPI` `JavaScript` `MySQL` `Docker` | [🔗 Live Demo](https://qr-saa-s-dynamic.vercel.app) | **8** |
-| [**SettleHub**](https://github.com/adityasing9/SettleHub) | Offline-first expense management & debt simplification engine with OCR scanner | `TypeScript` `PWA` `OCR` `Tailwind` | [🔗 Live Demo](https://adityasing9.github.io/SettleHub/) | **7** |
-| [**GlobalCart**](https://github.com/adityasing9/GlobalCart) | Full-stack digital products marketplace with checkout & payment workflow | `Flask` `Python` `MySQL` | [🔗 Live Demo](https://e-globalcart.vercel.app/) | **8** |
+- 🤖 Building autonomous desktop AI agents.
+- 🦀 Exploring Rust and native application development.
+- 🧠 Learning LLM architecture, RAG and machine learning.
+- ⚡ Developing CLI tools and workflow automation.
+- 📱 Building offline-first Progressive Web Apps.
+- 🖥️ Experimenting with operating system integration.
+- 🔬 Exploring local AI inference and intelligent automation.
+- 🚀 Turning personal problems into software projects.
 
-### 🛠️ Developer Tools & Systems
+<div align="center">
 
-| **Project** | **What it is** | **Stack** | **Demo / Repo** | **⭐ Stars** |
-|:---|:---|:---|:---:|---:|
-| [**ToolKit**](https://github.com/adityasing9/ToolKit) | Comprehensive suite of practical developer utilities & workflow automation | `Python` `Tools` `Automation` | [💻 GitHub](https://github.com/adityasing9/ToolKit) | **10** |
-| [**CyberHash**](https://github.com/adityasing9/CyberHash) | High-speed cryptographic toolkit and hash security analyzer | `JavaScript` `Security` `Crypto` | [🔗 Live Demo](https://cyber-hash-peach.vercel.app) | **10** |
-| [**RCPC**](https://github.com/adityasing9/RCPC) | Remote PC control & monitoring system with wireless audio and WebRTC streaming | `React` `FastAPI` `WebRTC` | [🔗 Live Demo](https://rcpr.vercel.app) | **9** |
-| [**Pass**](https://github.com/adityasing9/Pass) | Lightweight everyday productivity and workflow management utility | `Python` `CLI` `Utility` | [💻 GitHub](https://github.com/adityasing9/Pass) | **9** |
-| [**DevAnalyzer-Pro**](https://github.com/adityasing9/DevAnalyzer-Pro) | Developer skill & repository intelligence scanner with actionable insights | `FastAPI` `React` `GitHub API` | [🔗 Live Demo](https://githubscan-seven.vercel.app/) | **5** |
+<img src="./profile/about-life.svg?v=4" width="100%"/>
 
-## 🧭 Currently exploring
+</div>
 
-`AI agents` `RAG & Embeddings` `workflow automation` `machine learning` `backend architecture` `DSA & systems` `cloud deployment`
+---
+
+## 🔥 Flagship Projects
+
+### 🤖 DA — Autonomous Desktop AI Agent
+
+An intelligent, local-first desktop AI agent capable of understanding screen context, planning tasks and interacting with Windows applications.
+
+- Voice-driven desktop interaction
+- Screen understanding and visual context
+- Multi-step task planning and execution
+- Application and system automation
+- Local AI inference and persistent memory
+- Native Windows integration
+
+`Rust` `Tauri 2` `React` `TypeScript` `Ollama` `Windows API`
+
+[![Repository](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/adityasing9/DA)
+[![Release](https://img.shields.io/github/v/release/adityasing9/DA?style=for-the-badge&color=7c3aed)](https://github.com/adityasing9/DA/releases)
+![Stars](https://img.shields.io/github/stars/adityasing9/DA?style=for-the-badge&color=f59e0b)
+
+---
+
+### 🎬 MediaOS — All-in-One Media Toolkit
+
+A local-first multimedia workstation and command-line toolkit for managing, processing and editing media.
+
+- Media conversion and compression
+- Audio, video and image processing
+- Subtitle creation and editing
+- Local AI-powered transcription
+- Media library management
+- Desktop and command-line interfaces
+
+`Rust` `Tauri 2` `React` `FFmpeg` `SQLite` `Whisper`
+
+[![Repository](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/adityasing9/MediaOS)
+![Stars](https://img.shields.io/github/stars/adityasing9/MediaOS?style=for-the-badge&color=f59e0b)
+
+---
+
+### 🖥️ RCPC — Remote PC Control
+
+Control, monitor and interact with a Windows computer directly from a smartphone.
+
+- Remote desktop controls
+- Real-time system monitoring
+- Wireless PC audio streaming
+- WebRTC communication
+- Mobile-first PWA interface
+
+`React` `TypeScript` `Python` `FastAPI` `WebRTC` `PWA`
+
+[![Repository](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/adityasing9/RCPC)
+[![Demo](https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=vercel)](https://rcpr.vercel.app)
+![Stars](https://img.shields.io/github/stars/adityasing9/RCPC?style=for-the-badge&color=f59e0b)
+
+---
+
+### 🌐 Nudi — Live Travel Interpreter
+
+A real-time voice translation application designed to make multilingual conversations easier.
+
+- Two-way voice translation
+- Live multilingual captions
+- Support for 22 languages
+- Offline Kannada phrasebook
+- Local conversation history
+
+`TypeScript` `Node.js` `WebSockets` `Gemini` `Vercel`
+
+[![Repository](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/adityasing9/Nudi)
+[![Demo](https://img.shields.io/badge/Live_Demo-7c3aed?style=for-the-badge&logo=vercel)](https://nudi-delta.vercel.app)
+![Stars](https://img.shields.io/github/stars/adityasing9/Nudi?style=for-the-badge&color=f59e0b)
+
+---
+
+## 🛠️ Technology Stack
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=rust,python,typescript,javascript,cpp,c,java,html,css&perline=9"/>
+
+### Frontend & Application Development
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,tauri,electron,bootstrap&perline=7"/>
+
+### Backend & Databases
+
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,mysql,postgres,sqlite,supabase&perline=8"/>
+
+### AI & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=8"/>
+
+<br/><br/>
+
+![LLM](https://img.shields.io/badge/LLMs-09090b?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-7c3aed?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-09090b?style=for-the-badge&logo=ollama)
+![Agents](https://img.shields.io/badge/AI_Agents-06b6d4?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-09090b?style=for-the-badge)
+
+### Infrastructure & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,linux,windows,vscode,postman,npm&perline=10"/>
+
+</div>
+
+---
+
+## 🚀 Project Directory
+
+### 🧠 Artificial Intelligence & Machine Learning
+
+| Project | Description | Stack | Stars |
+|:---|:---|:---|:---:|
+| [Smart-AI-Study-Assistant](https://github.com/adityasing9/Smart-AI-Study-Assistant) | Multimodal study assistant with document intelligence | `React` `FastAPI` `RAG` | ![](https://img.shields.io/github/stars/adityasing9/Smart-AI-Study-Assistant?style=flat-square) |
+| [TSE](https://github.com/adityasing9/TSE) | AI terminal assistant for engineering students | `TypeScript` `AI` `CLI` | ![](https://img.shields.io/github/stars/adityasing9/TSE?style=flat-square) |
+| [StudyAI](https://github.com/adityasing9/StudyAI) | Document-based learning and question generation | `Python` `RAG` `NLP` | ![](https://img.shields.io/github/stars/adityasing9/StudyAI?style=flat-square) |
+| [WinOptimize-AI](https://github.com/adityasing9/WinOptimize-AI) | Intelligent Windows background process analyzer | `Python` `Windows API` | ![](https://img.shields.io/github/stars/adityasing9/WinOptimize-AI?style=flat-square) |
+
+### ⚡ Full-Stack Applications
+
+| Project | Description | Demo | Stars |
+|:---|:---|:---:|:---:|
+| [Hack-Pass](https://github.com/adityasing9/Hack-Pass) | Digital event tickets and QR attendance management | [Live](https://e-hackpass.vercel.app) | ![](https://img.shields.io/github/stars/adityasing9/Hack-Pass?style=flat-square) |
+| [QR-SaaS-Dynamic](https://github.com/adityasing9/QR-SaaS-Dynamic) | Dynamic QR codes, analytics and smart redirects | [Live](https://qr-saa-s-dynamic.vercel.app) | ![](https://img.shields.io/github/stars/adityasing9/QR-SaaS-Dynamic?style=flat-square) |
+| [SettleHub](https://github.com/adityasing9/SettleHub) | Offline-first expense splitting and settlement | [Live](https://adityasing9.github.io/SettleHub/) | ![](https://img.shields.io/github/stars/adityasing9/SettleHub?style=flat-square) |
+| [GlobalCart](https://github.com/adityasing9/GlobalCart) | Digital product marketplace and checkout platform | [Live](https://e-globalcart.vercel.app/) | ![](https://img.shields.io/github/stars/adityasing9/GlobalCart?style=flat-square) |
+
+### 🛠️ Developer Tools & Utilities
+
+| Project | Description | Stack | Stars |
+|:---|:---|:---|:---:|
+| [ToolKit](https://github.com/adityasing9/ToolKit) | Windows command-line utility suite | `Python` `CLI` | ![](https://img.shields.io/github/stars/adityasing9/ToolKit?style=flat-square) |
+| [Pass](https://github.com/adityasing9/Pass) | Peer-to-peer terminal file sharing | `Python` `CLI` | ![](https://img.shields.io/github/stars/adityasing9/Pass?style=flat-square) |
+| [CyberHash](https://github.com/adityasing9/CyberHash) | Interactive hash and security visualizations | `JavaScript` | ![](https://img.shields.io/github/stars/adityasing9/CyberHash?style=flat-square) |
+| [DevAnalyzer-Pro](https://github.com/adityasing9/DevAnalyzer-Pro) | GitHub profile and repository analytics | `FastAPI` `React` | ![](https://img.shields.io/github/stars/adityasing9/DevAnalyzer-Pro?style=flat-square) |
+
+<div align="center">
+
+[![Explore All Repositories](https://img.shields.io/badge/Explore_All_Repositories-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adityasing9?tab=repositories)
+
+</div>
+
+---
+
+## 🧠 AI & System Architecture
+
+<div align="center">
+
+<img src="./profile/ai-architecture.svg?v=4" width="100%"/>
+
+</div>
+
+### Areas of Interest
+
+| Domain | Technologies & Concepts |
+|:---|:---|
+| 🤖 AI Agents | Tool calling, reasoning, planning, memory, multimodal interaction |
+| 🧠 Machine Learning | Classification, regression, clustering, neural networks |
+| 📚 Generative AI | LLMs, RAG, embeddings, vector databases |
+| 🦀 Systems Programming | Rust, concurrency, memory safety, native APIs |
+| 🖥️ Desktop Engineering | Tauri, Windows integration, local inference |
+| 🌐 Web Engineering | Progressive Web Apps, REST APIs, WebSockets |
+| ⚙️ Automation | CLI utilities, task scheduling, workflow orchestration |
+| ☁️ Infrastructure | Serverless architecture, Docker, CI/CD |
+
+---
+
+## 🔭 Currently Exploring
+
+```text
+Artificial Intelligence
+├── Building Language Models from Scratch
+├── Autonomous AI Agents
+├── Multimodal Reasoning
+├── Local AI Inference
+└── Retrieval-Augmented Generation
+
+Systems Engineering
+├── Rust & Native Applications
+├── Operating System Integration
+├── High-Performance Computing
+├── Networking & WebRTC
+└── Distributed Systems
+
+Software Engineering
+├── Local-First Architecture
+├── Offline-First PWAs
+├── Serverless Applications
+├── Developer Productivity
+└── Scalable Backend Architecture
+```
+
+---
 
 ## 📊 GitHub activity
 
