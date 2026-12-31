@@ -1,65 +1,94 @@
-<img src="./profile/intro.svg" alt="Aaditya Singh — AI agents, desktop software and web apps" width="100%"/>
+<div align="center">
 
-I build tools for everyday tasks, from controlling my Windows PC by voice to revising for exams in the terminal. I use Rust and Tauri for desktop apps, Python for AI services, and TypeScript for the web.
+<img src="https://komarev.com/ghpvc/?username=adityasing9&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
 
-[Portfolio](https://adityasing9.github.io/portfolio) · [LinkedIn](https://www.linkedin.com/in/aaditya-singh-37594b3ba/) · [Email](mailto:to.msg.aadi@gmail.com) · [All repositories](https://github.com/adityasing9?tab=repositories)
+<br/>
 
-## Featured projects
+<img src="./profile/hero.svg?v=4" alt="Aaditya Singh — AIML Engineer, AI Builder, Full-Stack Developer" width="100%"/>
 
-### [DA](https://github.com/adityasing9/DA) · Desktop AI agent
+<br/><br/>
 
-Give DA a voice command on Windows 11. It reads the screen, plans the steps and interacts with apps using the mouse, keyboard and system tools. Ollama runs the model locally.
+<img src="./profile/about-life.svg?v=4" alt="What I build" width="100%"/>
 
-`Rust` `Tauri 2` `React` `Ollama` · [Releases](https://github.com/adityasing9/DA/releases)
+<br/><br/>
 
-### [MediaOS](https://github.com/adityasing9/MediaOS) · Local media toolkit
+<img src="./profile/signal.svg?v=4" alt="Current signal" width="100%"/>
 
-Convert a video, compress it and generate subtitles without uploading the source file. The desktop app and CLI keep the original media intact.
+<br/><br/>
 
-`Rust` `Tauri 2` `FFmpeg` `whisper.cpp`
+<img src="./profile/tech-stack-v2.svg?v=4" alt="Tech stack" width="100%"/>
 
-### [Nudi](https://github.com/adityasing9/Nudi) · Travel interpreter
+<br/><br/>
 
-Follow both sides of a conversation with live captions and spoken translations. An offline Kannada phrasebook stays available when the connection drops.
+<img src="./profile/ai-architecture.svg?v=4" alt="AI system architecture" width="100%"/>
 
-`TypeScript` `WebSockets` `Gemini` · [Try Nudi](https://nudi-delta.vercel.app)
+<br/><br/>
 
-## More projects
+<img src="./profile/project-map.svg?v=4" alt="Project constellation" width="100%"/>
 
-| Repository | What you can do | Stars |
-|:---|:---|---:|
-| [**RCPC**](https://github.com/adityasing9/RCPC) | Control a Windows PC and stream its audio to a phone via WebRTC. [Demo](https://rcpr.vercel.app) | **9** |
-| [**Smart-AI-Study-Assistant**](https://github.com/adityasing9/Smart-AI-Study-Assistant) | Ask questions about uploaded notes and images using RAG. [Demo](https://smart-ai-study-assistant.vercel.app/) | **16** |
-| [**TSE**](https://github.com/adityasing9/TSE) | Practise quizzes and spaced repetition flashcards in the terminal. | **10** |
-| [**SettleHub**](https://github.com/adityasing9/SettleHub) | Split expenses offline and simplify who owes whom. [Demo](https://adityasing9.github.io/SettleHub/) | **7** |
-| [**Hack-Pass**](https://github.com/adityasing9/Hack-Pass) | Issue event tickets and scan QR codes at check-in. [Demo](https://e-hackpass.vercel.app) | **8** |
+<br/><br/>
 
-<details>
-<summary>Explore eight more projects</summary>
+<img src="./profile/build-loop.svg?v=4" alt="Build loop" width="100%"/>
 
-| Repository | What you can do | Stars |
-|:---|:---|---:|
-| [**Pass**](https://github.com/adityasing9/Pass) | Discover nearby devices and transfer files from the terminal. | **9** |
-| [**ToolKit**](https://github.com/adityasing9/ToolKit) | Manage Windows and inspect system stats from the command line. | **10** |
-| [**WinOptimize-AI**](https://github.com/adityasing9/WinOptimize-AI) | Review startup apps and background processes on Windows. | **1** |
-| [**StudyAI**](https://github.com/adityasing9/StudyAI) | Turn course documents into summaries and exam questions. | **6** |
-| [**QR-SaaS-Dynamic**](https://github.com/adityasing9/QR-SaaS-Dynamic) | Change QR destinations and compare traffic across redirects. [Demo](https://qr-saa-s-dynamic.vercel.app) | **8** |
-| [**GlobalCart**](https://github.com/adityasing9/GlobalCart) | Browse, buy and receive digital products. [Demo](https://e-globalcart.vercel.app/) | **8** |
-| [**DevAnalyzer-Pro**](https://github.com/adityasing9/DevAnalyzer-Pro) | Explore GitHub repositories and the skills they demonstrate. [Demo](https://soft-biscochitos-0b28e5.netlify.app/) | **5** |
-| [**CyberHash**](https://github.com/adityasing9/CyberHash) | Explore hash functions and visualise security concepts. [Demo](https://cyber-hash-peach.vercel.app) | **10** |
+<br/><br/>
 
-</details>
+<img src="./profile/id-dashboard.svg?v=4" alt="Developer dashboard" width="100%"/>
 
-## GitHub activity
+<br/><br/>
 
-<img src="./profile/github-activity.svg" alt="Public repositories, stars and followers" width="100%"/>
+</div>
 
-<details>
-<summary>Contribution streak and 3D skyline</summary>
+## 🚀 Featured builds
 
-<p align="center">
-  <img src="./profile/streak-v2.svg" alt="Contribution totals and streaks" width="495"/>
-</p>
+### 🧠 AI & Intelligent Systems
+
+| **Project** | **What it is** | **Stack** | **Demo / Repo** | **⭐ Stars** |
+|:---|:---|:---|:---:|---:|
+| [**Smart-AI-Study-Assistant**](https://github.com/adityasing9/Smart-AI-Study-Assistant) | Cloud-native study companion with RAG, multimodal vision, and voice interaction | `React` `FastAPI` `RAG` `LLMs` | [🔗 Live Demo](https://smart-ai-study-assistant.vercel.app/) | **16** |
+| [**TSE**](https://github.com/adityasing9/TSE) | AI-powered Terminal Assistant for engineering students with intelligent reasoning | `TypeScript` `React` `AI` `CLI` | [🔗 Live Demo](https://portal-olive-ten.vercel.app/) | **10** |
+| [**StudyAI**](https://github.com/adityasing9/StudyAI) | Mini NotebookLM for students built with modular RAG architecture | `Python` `RAG` `NLP` `FastAPI` | [💻 GitHub](https://github.com/adityasing9/StudyAI) | **6** |
+| [**WinOptimize-AI**](https://github.com/adityasing9/WinOptimize-AI) | Intelligent Windows background process analyzer & 1-click optimizer | `Python` `AI` `Windows API` | [💻 GitHub](https://github.com/adityasing9/WinOptimize-AI) | **1** |
+
+### ⚡ Full-Stack & Web Platforms
+
+| **Project** | **What it is** | **Stack** | **Demo / Repo** | **⭐ Stars** |
+|:---|:---|:---|:---:|---:|
+| [**Hack-Pass**](https://github.com/adityasing9/Hack-Pass) | Production-ready event ticketing, dynamic QR tracking & Google Wallet integration | `Next.js` `TypeScript` `Supabase` | [🔗 Live Demo](https://e-hackpass.vercel.app) | **8** |
+| [**QR-SaaS-Dynamic**](https://github.com/adityasing9/QR-SaaS-Dynamic) | Dynamic QR code SaaS platform with analytics, smart redirects, and A/B testing | `FastAPI` `JavaScript` `MySQL` `Docker` | [🔗 Live Demo](https://qr-saa-s-dynamic.vercel.app) | **8** |
+| [**SettleHub**](https://github.com/adityasing9/SettleHub) | Offline-first expense management & debt simplification engine with OCR scanner | `TypeScript` `PWA` `OCR` `Tailwind` | [🔗 Live Demo](https://adityasing9.github.io/SettleHub/) | **7** |
+| [**GlobalCart**](https://github.com/adityasing9/GlobalCart) | Full-stack digital products marketplace with checkout & payment workflow | `Flask` `Python` `MySQL` | [🔗 Live Demo](https://e-globalcart.vercel.app/) | **8** |
+
+### 🛠️ Developer Tools & Systems
+
+| **Project** | **What it is** | **Stack** | **Demo / Repo** | **⭐ Stars** |
+|:---|:---|:---|:---:|---:|
+| [**ToolKit**](https://github.com/adityasing9/ToolKit) | Comprehensive suite of practical developer utilities & workflow automation | `Python` `Tools` `Automation` | [💻 GitHub](https://github.com/adityasing9/ToolKit) | **10** |
+| [**CyberHash**](https://github.com/adityasing9/CyberHash) | High-speed cryptographic toolkit and hash security analyzer | `JavaScript` `Security` `Crypto` | [🔗 Live Demo](https://cyber-hash-peach.vercel.app) | **10** |
+| [**RCPC**](https://github.com/adityasing9/RCPC) | Remote PC control & monitoring system with wireless audio and WebRTC streaming | `React` `FastAPI` `WebRTC` | [🔗 Live Demo](https://rcpr.vercel.app) | **9** |
+| [**Pass**](https://github.com/adityasing9/Pass) | Lightweight everyday productivity and workflow management utility | `Python` `CLI` `Utility` | [💻 GitHub](https://github.com/adityasing9/Pass) | **9** |
+| [**DevAnalyzer-Pro**](https://github.com/adityasing9/DevAnalyzer-Pro) | Developer skill & repository intelligence scanner with actionable insights | `FastAPI` `React` `GitHub API` | [🔗 Live Demo](https://githubscan-seven.vercel.app/) | **5** |
+
+## 🧭 Currently exploring
+
+`AI agents` `RAG & Embeddings` `workflow automation` `machine learning` `backend architecture` `DSA & systems` `cloud deployment`
+
+## 📊 GitHub activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityasing9&layout=compact&langs_count=6&hide_border=true&theme=transparent&title_color=7c3aed&text_color=a1a1aa&bg_color=09090b&cache_seconds=1800" alt="Most used programming languages" width="100%"/>
+
+<br/><br/>
+
+<img src="./profile/github-activity.svg?v=4" alt="GitHub activity — repositories and stars" width="100%"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com/?user=adityasing9&theme=dark&hide_border=true&border_radius=12&background=09090b&stroke=27272a&ring=ff9500&fire=ff9500&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff9500&sideLabels=ffffff&dates=a1a1aa&locale=en&date_format=M%20j%5B%2C%20Y%5D&timezone=Asia%2FKolkata" alt="GitHub contribution streak" width="100%"/>
+
+</div>
+
+## 🏙️ 3D Contribution 
 
 <div align="center">
 
@@ -77,4 +106,21 @@ Follow both sides of a conversation with live captions and spoken translations. 
 
 </div>
 
-</details>
+<div align="center">
+
+<br/>
+
+<img src="./profile/connect.svg?v=4" alt="Let's connect" width="100%"/>
+
+<br/><br/>
+
+<a href="https://adityasing9.github.io/portfolio"><img src="https://img.shields.io/badge/Portfolio-09090b?style=for-the-badge&logo=googlechrome&logoColor=06b6d4" alt="Portfolio"/></a>
+<a href="https://github.com/adityasing9"><img src="https://img.shields.io/badge/GitHub-09090b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/aaditya-singh-37594b3ba/"><img src="https://img.shields.io/badge/LinkedIn-09090b?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
+<a href="mailto:to.msg.aadi@gmail.com"><img src="https://img.shields.io/badge/Email-09090b?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
+
+<br/><br/>
+
+**Build → Learn → Improve → Ship. 🚀**
+
+</div>
